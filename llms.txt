@@ -1,0 +1,22 @@
+# Fresh BigCommerce Theme Documentation
+
+> Fresh is a BigCommerce theme by PapaThemes. Theme designed and developed by Papathemes
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/bigcommerce-themes/
+
+## Documentation
+
+- [Home](https://bc-fresh-docs.papathemes.com/): Theme designed and developed by Papathemes
+- [Release Notes](https://bc-fresh-docs.papathemes.com/changelog.html)
+- [Home Page Sections Customization](https://bc-fresh-docs.papathemes.com/customization-homepage.html): You can customize the content display on Home Page, rearrange content blocks, show or hide them from Theme Editor > Home Page > Sections.
+- [Global Customization](https://bc-fresh-docs.papathemes.com/customization.html): Main carousel displays on the home page can be input in Storefront > Home Page Carousel.
+- [FAQs](https://bc-fresh-docs.papathemes.com/faqs.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Theme Installation](https://bc-fresh-docs.papathemes.com/installation.html): When a new theme appears, click on the button Apply Theme as showing below:
+- [Quick Start Guide](https://bc-fresh-docs.papathemes.com/quickstart.html): This theme provides a powerful Theme Editor with many options let you change styles, colors, fonts and more.
+- [Help & Support](https://bc-fresh-docs.papathemes.com/support.html): If you have any problem, don't hesistate to contact us via email contact@papathemes.com.
+- [Update Guide](https://bc-fresh-docs.papathemes.com/update.html): Log into your admin panel, go to Storefront > My Themes > click Update Available button appears on the theme thumbnail.
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
